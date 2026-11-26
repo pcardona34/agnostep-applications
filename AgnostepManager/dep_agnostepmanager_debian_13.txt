@@ -1,0 +1,2 @@
+# X embeding needs a X server
+xserver-xorg

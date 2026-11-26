@@ -8,9 +8,13 @@ Its purpose is to list and provide an easy way to install a collection of GNUste
 
 ## Application List
 
-- A Web Browser: *Epeira*
-- A Family Events Reminder: *Birthday*
+- **AgnostepManager**: a gui for [agnostep-apps-manager](../../../agnostep-apps-manager).
+- **AudioMixer**: this Volum Control fork is tied to RPI machines.
+- **Birthday**: a Family Events Reminder
+- **Epeira**: Web Browser
 - (...) **To be completed**
+
+> [!NOTE] If you intend to install on other hardware then a RPI, use instead `AudioMixer` from [gnustep-recommended-apps](../../../gnustep-recommended-apps).
 
 ## Status
 
@@ -18,4 +22,4 @@ Its purpose is to list and provide an easy way to install a collection of GNUste
 > This is a work in progress tied to the next AGNoStep 3rd Release.
 
 > [!CAUTION]
-> Do NOT try to use this repo as is to install the related apps. The easiest way is to use [agnostep-apps-manager](../../../agnostep-apps-manager)
+> Do NOT try to use this repo as is to install the related apps. The easiest way is to use [agnostep-apps-manager](../../../agnostep-apps-manager).
