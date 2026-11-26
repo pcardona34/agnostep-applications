@@ -18,6 +18,7 @@
 SPIN='/-\|'
 FIND="YES"
 SCRIPTS=../../../SCRIPTS
+DEST=/usr/local/bin
 
 if [ ! -d ${SCRIPTS} ];then
     echo -e "Bad path: main SCRIPTS folder was not found.\n"
@@ -73,7 +74,7 @@ STR="Dependencies: Helper: AgnostepManager socket"
 subtitulo
 SOCKET=/usr/local/bin/agnomgr_socket
 if [ ! -f ${SOCKET} ];then
-    pushd .
+    pushd . >/dev/null
     cd Helper || exit 1
     printf "Building...\n"
 	 make clean
@@ -87,7 +88,7 @@ if [ ! -f ${SOCKET} ];then
 
 	 ok "All was done for AgnostepManager Socket Helper"
 	 sleep 3
-    popd
+    popd >/dev/null
 else
     ok "Already done."
 fi
@@ -96,7 +97,7 @@ fi
 
 STR="Dependencies: scripts";subtitulo
 
-pushd .
+pushd . >/dev/null
 cd SCRIPTS || exit 1
 for SC in *.sh
 do
@@ -105,7 +106,7 @@ sudo cp --verbose $SC $DEST/
 done
 cp --force --update _Xresources $HOME/.Xresources
 ok "Done";sleep 2
-popd
+popd >/dev/null
 
 ### Main app
 
