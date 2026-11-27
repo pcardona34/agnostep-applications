@@ -1,0 +1,4 @@
+# Suckless Web Browser
+surf
+# X embeding needs a X server
+xserver-xorg
