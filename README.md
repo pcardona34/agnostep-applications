@@ -9,7 +9,7 @@ Its purpose is to list and provide an easy way to install a collection of GNUste
 ## Application List
 
 - [AgnostepManager](../../../AgnostepManager): a gui for [agnostep-apps-manager](../../../agnostep-apps-manager).
-- [AudioMixer](../../../AudioMixer): this Volum Control fork is tied to RPI machines.
+- [AudioMixer](../../../AudioMixer): this Volum Control fork is tied to RPI[^1] machines.
 - [Birthday](../../../Birthday): a Family Events Reminder
 - [Dico](../../../Dico): a French Dictionary
 - [Epeira](../../../Epeira): Web Browser
@@ -18,7 +18,7 @@ Its purpose is to list and provide an easy way to install a collection of GNUste
 
 - (...) **To be completed**
 
-> [!NOTE] If you intend to install on other hardware then a RPI, use instead `AudioMixer` from [gnustep-recommended-apps](../../../gnustep-recommended-apps).
+[^1]: If you intend to install on other hardware then a RPI, use instead `AudioMixer` from [gnustep-recommended-apps](../../../gnustep-recommended-apps).
 
 ## Status
 
