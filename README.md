@@ -15,6 +15,7 @@ Its purpose is to list and provide an easy way to install a collection of GNUste
 - [Epeira](../../../Epeira): Web Browser
 - [Launcher](../../../Launcher): opens a filtered list of Applications for a quick launch
 - [Meteo](../../../Meteo): a Weather Application.
+- [Updater](../../../Updater): a gui for the System Packages Updater
 
 - (...) **To be completed**
 
