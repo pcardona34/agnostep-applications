@@ -76,6 +76,8 @@ printf "TOOLS - (1) Installing the script to perform updates in the background..
 pushd . >/dev/null
 cd SCRIPTS || exit 1
 sudo cp --verbose $SCRIPT ${DEST_BIN}/
+### we make it executable
+sudo chmod +x ${DEST_BIN}/$SCRIPT
 ### We set with setuid to permit background execution
 sudo chmod u+s ${DEST_BIN}/$SCRIPT
 popd >/dev/null
