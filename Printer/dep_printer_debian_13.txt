@@ -1,0 +1,11 @@
+xserver-xorg
+xterm
+cups
+cups-client
+cups-filters
+hplip
+hplip-data
+printer-driver-hpijs
+libsane-hpaio
+gv
+

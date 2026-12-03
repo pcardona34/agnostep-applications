@@ -1,0 +1,4 @@
+xserver-xorg
+xterm
+pass
+
